@@ -1,0 +1,464 @@
+{
+  "review_date": "2026-12-29",
+  "search_queries": [
+    "site:job-boards.greenhouse.io \"customer support\" specialist email chat phone United States",
+    "site:job-boards.greenhouse.io \"customer service representative\" customer care inbound calls United States",
+    "site:job-boards.greenhouse.io \"member experience\" phone email customer support member services United States",
+    "site:job-boards.greenhouse.io \"technical support\" ticket chat phone troubleshooting engineer United States",
+    "site:job-boards.greenhouse.io \"customer support manager\" support operations customer service team lead United States",
+    "site:job-boards.greenhouse.io \"customer experience associate\" customer support advocate chat tickets United States",
+    "site:job-boards.greenhouse.io \"customer service\" customer support agent customer care English United States"
+  ],
+  "records": [
+    {
+      "company": "Roadie",
+      "title": "Customer Support Specialist",
+      "shortlist": "Review",
+      "audit": "Match",
+      "note": "Helps drivers and customers track deliveries by phone.",
+      "source": "https://job-boards.greenhouse.io/roadie/jobs/8991585002",
+      "search_group": 1
+    },
+    {
+      "company": "Enova International",
+      "title": "Small Business Customer Service Representative (Remote)",
+      "shortlist": "Review",
+      "audit": "Match",
+      "note": "Responds directly to incoming customer calls.",
+      "source": "https://job-boards.greenhouse.io/enova/jobs/8499513",
+      "search_group": 2
+    },
+    {
+      "company": "Parsley Health",
+      "title": "Customer Support Representative",
+      "shortlist": "Review",
+      "audit": "Match",
+      "note": "Handles member questions on the phone and by message.",
+      "source": "https://job-boards.greenhouse.io/parsleyhealth/jobs/8209694003",
+      "search_group": 3
+    },
+    {
+      "company": "Motive",
+      "title": "Product Support Specialist",
+      "shortlist": "Review",
+      "audit": "Match",
+      "note": "Helps customers install and troubleshoot devices by call.",
+      "source": "https://job-boards.greenhouse.io/gomotive/jobs/8890306002",
+      "search_group": 4
+    },
+    {
+      "company": "Via",
+      "title": "Customer Support Manager",
+      "shortlist": "Skip",
+      "audit": "Outside",
+      "note": "Manages a team. Call centre experience describes a qualification.",
+      "source": "https://job-boards.greenhouse.io/via/jobs/8559823002",
+      "search_group": 5
+    },
+    {
+      "company": "Robinhood",
+      "title": "Customer Experience Associate, Pathway",
+      "shortlist": "Review",
+      "audit": "Match",
+      "note": "Provides customer service by phone while studying for licences.",
+      "source": "https://job-boards.greenhouse.io/robinhood/jobs/8329280",
+      "search_group": 6
+    },
+    {
+      "company": "Meridial",
+      "title": "Customer Support Agent - Freelance Project",
+      "shortlist": "Review",
+      "audit": "Match",
+      "note": "Handles retirement plan enquiries by phone.",
+      "source": "https://job-boards.greenhouse.io/agency/jobs/4698413101",
+      "search_group": 7
+    },
+    {
+      "company": "Paradigm",
+      "title": "Customer Support Specialist - MerusCase",
+      "shortlist": "Review",
+      "audit": "Match",
+      "note": "Provides product support to existing customers by phone.",
+      "source": "https://job-boards.greenhouse.io/joinparadigm/jobs/4657134005",
+      "search_group": 1
+    },
+    {
+      "company": "Climate First Bank",
+      "title": "Customer Obsession Representative",
+      "shortlist": "Review",
+      "audit": "Match",
+      "note": "Handles incoming calls on the bank’s main line.",
+      "source": "https://job-boards.greenhouse.io/climatefirstbank/jobs/4541275009",
+      "search_group": 2
+    },
+    {
+      "company": "Workit Health",
+      "title": "Member Experience Specialist",
+      "shortlist": "Review",
+      "audit": "Unresolved",
+      "note": "The link led to the general jobs board.",
+      "source": "https://job-boards.greenhouse.io/workithealth/jobs/4476518009",
+      "search_group": 3
+    },
+    {
+      "company": "NICE",
+      "title": "Voice Operations Engineer",
+      "shortlist": "Skip",
+      "audit": "Outside",
+      "note": "Voice platform operations and escalation. No clear external phone duty.",
+      "source": "https://job-boards.greenhouse.io/nice/jobs/5059551101",
+      "search_group": 4
+    },
+    {
+      "company": "Convene Hospitality Group",
+      "title": "Global Support Manager",
+      "shortlist": "Skip",
+      "audit": "Outside",
+      "note": "Manages the support function.",
+      "source": "https://job-boards.greenhouse.io/convene/jobs/8381363",
+      "search_group": 5
+    },
+    {
+      "company": "Faire",
+      "title": "Customer Experience Associate (3 Month Fixed-Term Contract)",
+      "shortlist": "Review",
+      "audit": "Match",
+      "note": "Can cover customer phone support after training as needed.",
+      "source": "https://job-boards.greenhouse.io/faire/jobs/8991656002",
+      "search_group": 6
+    },
+    {
+      "company": "La Senza",
+      "title": "Call Centre Agent",
+      "shortlist": "Review",
+      "audit": "Match",
+      "note": "Answers incoming shopper calls and written enquiries.",
+      "source": "https://job-boards.greenhouse.io/lasenza/jobs/8318274",
+      "search_group": 7
+    },
+    {
+      "company": "ARIVE",
+      "title": "Customer Support Analyst",
+      "shortlist": "Review",
+      "audit": "Match",
+      "note": "Investigates product issues over the phone among other channels.",
+      "source": "https://job-boards.greenhouse.io/arive/jobs/4006292008",
+      "search_group": 1
+    },
+    {
+      "company": "Galaxy Service Partners",
+      "title": "Customer Service Representative",
+      "shortlist": "Review",
+      "audit": "Match",
+      "note": "RCI Doors service desk handles incoming scheduling calls.",
+      "source": "https://job-boards.greenhouse.io/galaxyservicepartners/jobs/4531794009",
+      "search_group": 2
+    },
+    {
+      "company": "Toastmasters International",
+      "title": "Club Quality and Member Support Representative (Hybrid)",
+      "shortlist": "Review",
+      "audit": "Match",
+      "note": "Handles club and member enquiries by telephone.",
+      "source": "https://job-boards.greenhouse.io/toastmastersinternational/jobs/5494851008",
+      "search_group": 3
+    },
+    {
+      "company": "Sharp Electronics",
+      "title": "National Help Desk Engineer I",
+      "shortlist": "Review",
+      "audit": "Unresolved",
+      "note": "The link led to the general jobs board.",
+      "source": "https://job-boards.greenhouse.io/sharpelectronics/jobs/4468334009",
+      "search_group": 4
+    },
+    {
+      "company": "Sezzle",
+      "title": "Customer Support Manager",
+      "shortlist": "Skip",
+      "audit": "Outside",
+      "note": "Manages customer support staff.",
+      "source": "https://job-boards.greenhouse.io/sezzle/jobs/8236547003",
+      "search_group": 5
+    },
+    {
+      "company": "ClearScore Technology Limited",
+      "title": "Customer Experience Associate",
+      "shortlist": "Review",
+      "audit": "Match",
+      "note": "Helps brokers with their requests over the phone.",
+      "source": "https://job-boards.greenhouse.io/clearscoretechnologylimited/jobs/4906307101",
+      "search_group": 6
+    },
+    {
+      "company": "Rush Street Interactive",
+      "title": "Sportsbook and Online Casino Customer Support Agent - Swing Shift",
+      "shortlist": "Review",
+      "audit": "Match",
+      "note": "Supports players by phone on a swing shift.",
+      "source": "https://job-boards.greenhouse.io/rushstreetinteractive/jobs/6256141004",
+      "search_group": 7
+    },
+    {
+      "company": "OnBoard",
+      "title": "Customer Support Specialist I",
+      "shortlist": "Review",
+      "audit": "Match",
+      "note": "Resolves product issues with customers by phone.",
+      "source": "https://job-boards.greenhouse.io/onboardmeetings/jobs/6280807004",
+      "search_group": 1
+    },
+    {
+      "company": "Fix-It 24/7",
+      "title": "Customer Service Representative",
+      "shortlist": "Review",
+      "audit": "Match",
+      "note": "Answers customer calls and schedules service visits.",
+      "source": "https://job-boards.greenhouse.io/fix-it24-7/jobs/4184072009",
+      "search_group": 2
+    },
+    {
+      "company": "Fruitful",
+      "title": "Member Support Specialist",
+      "shortlist": "Review",
+      "audit": "Match",
+      "note": "Returns calls from the main member support line.",
+      "source": "https://job-boards.greenhouse.io/fruitful/jobs/5981735004",
+      "search_group": 3
+    },
+    {
+      "company": "Upshop",
+      "title": "Customer Support Specialist",
+      "shortlist": "Review",
+      "audit": "Unresolved",
+      "note": "The link led to the general jobs board.",
+      "source": "https://job-boards.greenhouse.io/upshop/jobs/5258713007",
+      "search_group": 4
+    },
+    {
+      "company": "Engine",
+      "title": "Manager, Member Support",
+      "shortlist": "Skip",
+      "audit": "Outside",
+      "note": "Coaches direct reports and reviews support calls.",
+      "source": "https://job-boards.greenhouse.io/engine/jobs/8160650003",
+      "search_group": 5
+    },
+    {
+      "company": "Natera",
+      "title": "Customer Experience Associate",
+      "shortlist": "Review",
+      "audit": "Unresolved",
+      "note": "The link led to the general jobs board.",
+      "source": "https://job-boards.greenhouse.io/natera/jobs/6304958004",
+      "search_group": 6
+    },
+    {
+      "company": "MetTel",
+      "title": "Customer Service Agent",
+      "shortlist": "Review",
+      "audit": "Match",
+      "note": "Answers customer calls about wireline products.",
+      "source": "https://job-boards.greenhouse.io/mettel/jobs/4664603006",
+      "search_group": 7
+    },
+    {
+      "company": "PitchBook Data",
+      "title": "Customer Support Specialist",
+      "shortlist": "Review",
+      "audit": "Match",
+      "note": "Answers existing client enquiries by phone.",
+      "source": "https://job-boards.greenhouse.io/pitchbookdata/jobs/4733943006",
+      "search_group": 1
+    },
+    {
+      "company": "Lex Cooling, Heating, Plumbing and Electric",
+      "title": "Customer Service Representative",
+      "shortlist": "Review",
+      "audit": "Unresolved",
+      "note": "The link led to the general jobs board.",
+      "source": "https://job-boards.greenhouse.io/lex/jobs/5467014008",
+      "search_group": 2
+    },
+    {
+      "company": "Mochi Health",
+      "title": "Member Experience Representative, Messaging",
+      "shortlist": "Skip",
+      "audit": "Unresolved",
+      "note": "The link led to the general jobs board.",
+      "source": "https://job-boards.greenhouse.io/mochihealth/jobs/5504578008",
+      "search_group": 3
+    },
+    {
+      "company": "CallRail",
+      "title": "Technical Support Specialist - Tier II",
+      "shortlist": "Skip",
+      "audit": "Outside",
+      "note": "Works on call routing and scheduled screen shares. No explicit phone support duty.",
+      "source": "https://job-boards.greenhouse.io/callrail/jobs/8373940",
+      "search_group": 4
+    },
+    {
+      "company": "Locus Robotics",
+      "title": "Senior Customer Support Manager, Robotics",
+      "shortlist": "Skip",
+      "audit": "Outside",
+      "note": "Manages robotics support.",
+      "source": "https://job-boards.greenhouse.io/locusrobotics/jobs/5275169007",
+      "search_group": 5
+    },
+    {
+      "company": "FIGS",
+      "title": "TEAMS Operations & Customer Experience Associate",
+      "shortlist": "Skip",
+      "audit": "Outside",
+      "note": "Names email and unspecified other channels.",
+      "source": "https://job-boards.greenhouse.io/figs15/jobs/8912747002",
+      "search_group": 6
+    },
+    {
+      "company": "Tebra",
+      "title": "Customer Care Advocate I",
+      "shortlist": "Skip",
+      "audit": "Match",
+      "note": "Handles inbound calls and helps customers by phone.",
+      "source": "https://job-boards.greenhouse.io/tebra/jobs/4764346005",
+      "search_group": 7
+    },
+    {
+      "company": "Fabric",
+      "title": "Customer Support Specialist",
+      "shortlist": "Review",
+      "audit": "Unresolved",
+      "note": "The link led to the general jobs board.",
+      "source": "https://job-boards.greenhouse.io/fabric83/jobs/7869892003",
+      "search_group": 1
+    },
+    {
+      "company": "Beyond Finance",
+      "title": "Customer Service Representative",
+      "shortlist": "Review",
+      "audit": "Match",
+      "note": "Handles client calls. Employer declines unsolicited recruiter submissions.",
+      "source": "https://job-boards.greenhouse.io/beyondfinance/jobs/7746653",
+      "search_group": 2
+    },
+    {
+      "company": "ŌURA",
+      "title": "Member Experience, Senior Operations Specialist (12-month Fixed-Term)",
+      "shortlist": "Skip",
+      "audit": "Outside",
+      "note": "Operations role. Employer declines agency resumes.",
+      "source": "https://job-boards.greenhouse.io/oura/jobs/4531662009",
+      "search_group": 3
+    },
+    {
+      "company": "CI Azumano",
+      "title": "Infrastructure Support Engineer",
+      "shortlist": "Skip",
+      "audit": "Outside",
+      "note": "Helps internal staff with IT problems by phone.",
+      "source": "https://job-boards.greenhouse.io/ciazumano/jobs/4763073005",
+      "search_group": 4
+    },
+    {
+      "company": "Velora",
+      "title": "Head of Support",
+      "shortlist": "Skip",
+      "audit": "Outside",
+      "note": "Heads the support function.",
+      "source": "https://job-boards.greenhouse.io/velora/jobs/4525058009",
+      "search_group": 5
+    },
+    {
+      "company": "SPS North America",
+      "title": "Customer Experience Associate",
+      "shortlist": "Skip",
+      "audit": "Outside",
+      "note": "Routes incoming calls as part of office administration.",
+      "source": "https://job-boards.greenhouse.io/spsnorthamerica/jobs/5519646008",
+      "search_group": 6
+    },
+    {
+      "company": "CharterUP",
+      "title": "Customer Support Coordinator",
+      "shortlist": "Skip",
+      "audit": "Match",
+      "note": "Handles inbound reservation and itinerary calls.",
+      "source": "https://job-boards.greenhouse.io/charterup/jobs/5518442008",
+      "search_group": 7
+    },
+    {
+      "company": "Twist Bioscience",
+      "title": "Customer Support Specialist",
+      "shortlist": "Review",
+      "audit": "Match",
+      "note": "Resolves customer questions about products and orders by phone.",
+      "source": "https://job-boards.greenhouse.io/twistbioscience/jobs/8495045",
+      "search_group": 1
+    },
+    {
+      "company": "Guild Garage Group",
+      "title": "Customer Service Representative",
+      "shortlist": "Review",
+      "audit": "Match",
+      "note": "Takes high volumes of incoming customer calls.",
+      "source": "https://job-boards.greenhouse.io/guildgaragegroup/jobs/4384905009",
+      "search_group": 2
+    },
+    {
+      "company": "Hello Heart",
+      "title": "User Support Specialist",
+      "shortlist": "Review",
+      "audit": "Match",
+      "note": "Manages member phone and email enquiries.",
+      "source": "https://job-boards.greenhouse.io/helloheart/jobs/8908925002",
+      "search_group": 3
+    },
+    {
+      "company": "Twilio",
+      "title": "Technical Support Engineer 2",
+      "shortlist": "Review",
+      "audit": "Match",
+      "note": "Calls customers to troubleshoot messaging issues.",
+      "source": "https://job-boards.greenhouse.io/twilio/jobs/8028473",
+      "search_group": 4
+    },
+    {
+      "company": "Ethos Life",
+      "title": "Partnership Support Manager",
+      "shortlist": "Skip",
+      "audit": "Unresolved",
+      "note": "The link led to the general jobs board.",
+      "source": "https://job-boards.greenhouse.io/ethoslife/jobs/8782452002",
+      "search_group": 5
+    },
+    {
+      "company": "Heat Geek",
+      "title": "Customer Experience Associate",
+      "shortlist": "Skip",
+      "audit": "Match",
+      "note": "Handles homeowner and installer support queries by phone.",
+      "source": "https://job-boards.greenhouse.io/heatgeek/jobs/4846502101",
+      "search_group": 6
+    },
+    {
+      "company": "Agoda",
+      "title": "Senior Support Specialist - English (Gurgaon)",
+      "shortlist": "Skip",
+      "audit": "Unresolved",
+      "note": "The link led to the general jobs board.",
+      "source": "https://job-boards.greenhouse.io/agoda/jobs/8385056",
+      "search_group": 7
+    },
+    {
+      "company": "Granum",
+      "title": "Customer Support Specialist",
+      "shortlist": "Review",
+      "audit": "Match",
+      "note": "Answers first-line customer questions by phone.",
+      "source": "https://job-boards.greenhouse.io/granum/jobs/8972249002",
+      "search_group": 1
+    }
+  ]
+}
