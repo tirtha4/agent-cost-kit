@@ -1,0 +1,89 @@
+{
+  "query": "Godox SL60IIBi bi color LED Video Light 70W new",
+  "region": "US",
+  "currency": "USD",
+  "as_of": "2026-12-29",
+  "note": "Selected fields from Google Shopping through Monid. The short descriptions are editorial groupings. A missing field does not establish cost, inventory or availability.",
+  "offers": [
+    {
+      "position": 1,
+      "source": "alibaba.com",
+      "extracted_price": 118,
+      "delivery": null,
+      "product_id": "4961627533703556926",
+      "description": "Light"
+    },
+    {
+      "position": 2,
+      "source": "eBay",
+      "extracted_price": 358,
+      "delivery": "Free delivery",
+      "product_id": "16900601069274396425",
+      "description": "Softbox bundle"
+    },
+    {
+      "position": 3,
+      "source": "eBay - fotospeedx-us",
+      "extracted_price": 358,
+      "delivery": "Free delivery",
+      "product_id": "6128851835423939437",
+      "description": "Two lights and accessories"
+    },
+    {
+      "position": 4,
+      "source": "eBay - focucamdevice",
+      "extracted_price": 159.89,
+      "delivery": "Free delivery",
+      "product_id": "9065835597806988104",
+      "description": "Softbox and barndoor bundle"
+    },
+    {
+      "position": 5,
+      "source": "eBay - fotospeedx-us",
+      "extracted_price": 179,
+      "delivery": "Free delivery",
+      "product_id": "7642751383671139457",
+      "description": "Accessory bundle"
+    },
+    {
+      "position": 6,
+      "source": "eBay - fotospeedx-us",
+      "extracted_price": 358,
+      "delivery": "Free delivery",
+      "product_id": "222199252235350292",
+      "description": "Two lights and accessories"
+    },
+    {
+      "position": 7,
+      "source": "eBay",
+      "extracted_price": 358,
+      "delivery": "Free delivery",
+      "product_id": "12153109046993303394",
+      "description": "Two lights and accessories"
+    },
+    {
+      "position": 8,
+      "source": "eBay",
+      "extracted_price": 174,
+      "delivery": "Free delivery",
+      "product_id": null,
+      "description": "Softbox bundle"
+    },
+    {
+      "position": 9,
+      "source": "B&H Photo-Video-Audio",
+      "extracted_price": 429,
+      "delivery": "Free delivery by Thu",
+      "product_id": "11790225755932080240",
+      "description": "Two-light kit"
+    },
+    {
+      "position": 10,
+      "source": "eBay - fotospeedx-us",
+      "extracted_price": 179,
+      "delivery": "Free delivery",
+      "product_id": "16030058455500644285",
+      "description": "Softbox bundle"
+    }
+  ]
+}
